@@ -1,2 +1,2 @@
-# meu__repositorio__de__autenticacoes__DIO
+ # Meu Repositório de Autenticações - DIO
 Repositório de teste de autenticações.
